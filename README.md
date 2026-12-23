@@ -1,16 +1,36 @@
-## Hi there 👋
+<p align="center">
+  <img src="./banner.jpg" alt="OPlus Systems" width="100%">
+</p>
 
-<!--
-**oplus-eg/oplus-eg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div dir="rtl">
 
-Here are some ideas to get you started:
+## أهلاً بيك في OPlus Systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+بنعمل أنظمة كاشير وإدارة للمحلات والمطاعم في مصر. البيع والمخزون والأرباح في مكان واحد وبالعربي.
+
+### أنظمتنا
+
+| النظام | مناسب لمين |
+| :-- | :-- |
+| **OPlus SuperMarket System** | السوبر ماركت والميني ماركت |
+| **OPlus Store** | أي محل بيبيع بالباركود |
+| **OPlus Restaurant** | المطاعم |
+| **OPlus Trade** | محلات الجملة ونص الجملة والقطاعي |
+| **OPlus Mobile & Cash** | محلات الموبايلات والإكسسوارات وخدمات الكاش |
+
+### ليه OPlus SuperMarket System؟
+
+- بيبيع ويطبع من غير إنترنت خالص.
+- بيشتغل على أكتر من جهاز على شبكة المحل.
+- بيقبل كاش وفيزا وإنستاباي وفودافون كاش.
+- بيوريك صافي ربحك بعد التكلفة، وأكتر وأقل الأصناف مبيعاً.
+
+### كلمنا
+
+[واتساب](https://wa.me/201055773040) · [فيسبوك](https://www.facebook.com/OPlusSystems) · [إنستجرام](https://www.instagram.com/oplus_systems) · [لينكدإن](https://www.linkedin.com/company/oplus-systems)
+
+</div>
+
+---
+
+**OPlus Systems** builds offline-first POS and business management software for shops and restaurants in Egypt.
